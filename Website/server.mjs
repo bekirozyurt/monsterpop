@@ -1,7 +1,7 @@
 import {createServer} from 'node:http'
 import {readFileSync,readdirSync} from 'node:fs'
 import {extname} from 'node:path'
-import {pathToFileURL} from 'node:url'
+import {fileURLToPath} from 'node:url'
 import {page} from './page.mjs'
 const dir=new URL('./public/',import.meta.url)
 const types={'.png':'image/png','.webp':'image/webp','.txt':'text/plain; charset=utf-8','.ttf':'font/ttf','.css':'text/css','.js':'text/javascript'}
@@ -22,5 +22,8 @@ export function server(){
   send(404,'Monster Pop · 404')
  })
 }
-if(import.meta.url===pathToFileURL(process.argv[1]).href)
- server().listen(Number(process.env.PORT||3094),process.env.HOST||'127.0.0.1')
+if([process.argv[1],process.env.pm_exec_path].includes(fileURLToPath(import.meta.url))){
+ const app=server()
+ app.listen(Number(process.env.PORT||3094),process.env.HOST||'127.0.0.1',()=>console.log('Monster Pop',app.address().port))
+ for(const signal of ['SIGINT','SIGTERM'])process.once(signal,()=>app.close())
+}
