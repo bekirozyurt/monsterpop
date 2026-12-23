@@ -96,7 +96,7 @@ public sealed partial class MonsterPop
     void TrySwap(int a,int b)
     {
         Highlight();
-        if(!board.Near(a,b)){tip.text="Yalnızca bir kutu kaydır";return;}
+        if(!board.Near(a,b)){tip.text=GameText.OneSpace;return;}
         StartCoroutine(Turn(a,b));
     }
     void Up(Vector2 p)
@@ -113,15 +113,15 @@ public sealed partial class MonsterPop
         Display(board.tiles);
         var delta=(p-touchStart)/step;
         if(Mathf.Max(Mathf.Abs(delta.x),Mathf.Abs(delta.y))>=PopSwipe.Threshold){
-            Highlight();tip.text="Yatay veya dikey kaydır";return;
+            Highlight();tip.text=GameText.Direction;return;
         }
         if(selected<0){
             Highlight(tapped);
             int type=board.tiles[tapped];
-            tip.text=PopLevel.Names[type]+"  ·  <color=#087A40>+"+PopLevel.Points[type]+" puan</color>";
+            tip.text=PopLevel.Names[type]+"  ·  "+GreenPoints(PopLevel.Points[type]);
             PlaySound("pick");return;
         }
-        if(selected==tapped){Highlight();tip.text="Seçim kaldırıldı";return;}
+        if(selected==tapped){Highlight();tip.text=GameText.Deselected;return;}
         TrySwap(selected,tapped);
     }
     IEnumerator Tween(float duration,Action<float> tick)
@@ -151,13 +151,13 @@ public sealed partial class MonsterPop
             two.anchoredPosition=Vector2.Lerp(end,start,u);
         });
         if(waves==null){
-            tip.text="Eşleşme yok, hamle korundu";
+            tip.text=GameText.NoMatch;
             Display(board.tiles);busy=false;yield break;
         }
         foreach(var wave in waves){
             Display(wave.before);
             Stats(wave.score,wave.got,wave.ice);
-            tip.text=GreenPoints(wave.gain)+(wave.chain>1?"    Zincir ×"+Math.Min(3,wave.chain):"");
+            tip.text=GreenPoints(wave.gain)+(wave.chain>1?GameText.Chain+Math.Min(3,wave.chain):"");
             PlaySound("pop"+Math.Min(5,wave.chain),voices ? .29f : .72f);
             if(sound&&voices)StartCoroutine(Chatter(wave.voiceMask));
             int iceLeft=Array.FindAll(wave.ice,v=>v).Length;
@@ -194,7 +194,7 @@ public sealed partial class MonsterPop
             if(wave.chain==waves.Count)PlaySound("land");
         }
         Display(board.tiles);
-        tip.text=shuffled?"Yeni hamle için karıştırıldı":GreenPoints(board.score-before)+(waves.Count>1?"    "+waves.Count+" patlama":"");
+        tip.text=shuffled?GameText.Shuffled:GreenPoints(board.score-before)+(waves.Count>1?"    "+waves.Count+GameText.Pops:"");
         idle=0;busy=false;
         if(board.Done){PlaySound(board.Won?"win":"retry");Open("result");}
     }

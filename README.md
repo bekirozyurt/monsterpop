@@ -1,6 +1,14 @@
 # Monster Pop · Android test sürümü
 
-Unity 6000.6.7f1 · Android 8.0 ve üzeri · ARM64 · OpenGL ES 3 · Türkçe
+Unity 6000.6.7f1 · Android 8.0 ve üzeri · ARM64 · OpenGL ES 3 · Türkçe ve İngilizce
+
+## 0.1.4 · Türkçe ve İngilizce
+
+Sağ üstteki duraklatma düğmesiyle Ayarlar menüsünü aç. Dil satırında Türkçe veya English seç. Altın renkli düğme etkin dili gösterir. Bölüm sonucu açıkken alttaki dil satırını da kullanabilirsin. İlk dil Türkçedir. Oyun tercihi kendi kayıtlarında saklar ve dil değişikliğini mevcut bölümü yeniden başlatmadan uygular.
+
+Open Settings with the pause button in the top right. Select English or Türkçe under Language. The gold button shows the current language. You can also switch languages on the results screen. Each game remembers its own preference.
+
+Oyun metinleri `Assets/Scripts/GameText.cs` içinde iki dilde birlikte tutulur.
 
 ## 0.1.3 güncellemesi
 

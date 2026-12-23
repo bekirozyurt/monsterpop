@@ -36,12 +36,13 @@ public sealed partial class MonsterPop : MonoBehaviour
     Action pressedAction;
     Rect pressedBounds;
     string menu;
-    readonly string[] worlds={"Güneşli Kıyı","Çiçek Vadisi","Yıldız Zirvesi"};
+    string WorldName=>World==0?GameText.Sunny:World==1?GameText.Flower:GameText.Star;
     readonly string[] artNames={"Shore","Vale","Peak"};
     static readonly Color[] tileColor={Col("374681"),Col("404F90")};
     int World => (board.id-1)/10;
     void Start()
     {
+        GameText.LoadPreference();
         Application.targetFrameRate=60;
         QualitySettings.vSyncCount=0;
         Screen.orientation=ScreenOrientation.Portrait;
@@ -108,7 +109,7 @@ public sealed partial class MonsterPop : MonoBehaviour
         Display(board.tiles);
         Stats(board.score,board.got,board.ice);
         if(board.id==1&&board.left==6)Hint();
-        else tip.text=board.id==11?"Buzun yanında eşleştir":board.id==7?"Ember 50 puan kazandırır!":"Üç aynı canavarı yan yana getir";
+        else tip.text=board.id==11?GameText.IceHint:board.id==7?GameText.EmberHint:GameText.MatchHint;
         if(board.Done)Open("result");
     }
     void Panel(Transform p,float x,float y,float w,float h,string color="192959",int r=30)
@@ -133,11 +134,11 @@ public sealed partial class MonsterPop : MonoBehaviour
         for(int i=0;i<3;i++)for(int j=0;j<2;j++)art.Box(p,69+i*16,y-8+j*16,12,12,"FFFFFF",3);
         Button(635,y,110,76,"",()=>Open("pause"));
         for(int i=-1;i<=1;i+=2)art.Box(p,635+i*11,y,12,34,"FFFFFF",4);
-        var title=art.Label(p,"BÖLÜM "+board.id,360,y-15,400,62,48,"FFFFFF");
+        var title=art.Label(p,GameText.Level+board.id,360,y-15,400,62,48,"FFFFFF");
         var shadow=title.gameObject.AddComponent<Outline>();
         shadow.effectColor=Col("1F376CD9");shadow.effectDistance=new Vector2(3,-3);
         art.Box(p,360,y+31,272,43,"193475DF",21);
-        art.Label(p,worlds[World],360,y+30,256,40,24,"FFFFFF");
+        art.Label(p,WorldName,360,y+30,256,40,24,"FFFFFF");
         y=top-83;
         Panel(p,360,y,670,121);
         art.Picture(p,"Cup",85,y-3,78,78);
@@ -146,7 +147,7 @@ public sealed partial class MonsterPop : MonoBehaviour
         meter=art.Box(p,141,y+23,1,15,"5CF58B",7);
         meter.rectTransform.pivot=new Vector2(0,.5f);
         art.Box(p,482,y,3,78,"50619C",1);
-        art.Label(p,"HAMLE",587,y-26,165,35,23,"BDDBFF");
+        art.Label(p,GameText.Moves,587,y-26,165,35,23,"BDDBFF");
         turns=art.Label(p,"",587,y+15,172,62,51,"FFE277");
     }
     void DrawBoard()
@@ -171,7 +172,7 @@ public sealed partial class MonsterPop : MonoBehaviour
         float y=top+736;
         Panel(p,251,y,450,93,"F4F8FF",28);
         tip=art.Label(p,"",251,y,415,76,27,"233976");
-        Button(597,y,193,87,"İpucu",Hint,true,33);
+        Button(597,y,193,87,GameText.Hint,Hint,true,33);
         y=top+856+Mathf.Clamp((height-1250)*.15f,0,60);
         bool task=L.target>=0||L.ice.Length>0;
         Panel(p,360,y,660,task?143:116,"1C3168",27);
@@ -195,8 +196,8 @@ public sealed partial class MonsterPop : MonoBehaviour
         meter.rectTransform.sizeDelta=new Vector2(310*Mathf.Clamp01((float)value/L.goal),15);
         var tasks=new List<string>();
         if(L.target>=0)tasks.Add(PopLevel.Names[L.target]+"  "+Math.Min(got,L.quota)+" / "+L.quota);
-        if(L.ice.Length>0)tasks.Add("Buz  "+(L.ice.Length-ice.Count(x=>x))+" / "+L.ice.Length);
-        objectives.text=tasks.Count==0?"CANAVAR PUANLARI":string.Join("     •     ",tasks);
+        if(L.ice.Length>0)tasks.Add(GameText.Ice+(L.ice.Length-ice.Count(x=>x))+" / "+L.ice.Length);
+        objectives.text=tasks.Count==0?GameText.PointsHeading:string.Join("     •     ",tasks);
         for(int i=0;i<ice.Length;i++){
             cells[i].color=ice[i]?Col("63BFE4"):tileColor[(i/L.n+i%L.n)%2];
             backs[i].color=ice[i]?Col("B6FAFF"):Col("28396F");
@@ -222,6 +223,6 @@ public sealed partial class MonsterPop : MonoBehaviour
         var p=board.id==1&&board.left==6?(7,12):board.Hint();
         Highlight(p.Item1,p.Item2);
         selected=-1;hintA=p.Item1;hintB=p.Item2;
-        tip.text=board.id==1&&board.left==6?"Mavi Frost’u bir kutu aşağı kaydır":"Sarı kutuları birbiriyle değiştir";
+        tip.text=board.id==1&&board.left==6?GameText.FirstHint:GameText.SwapHint;
     }
 }

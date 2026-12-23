@@ -37,7 +37,7 @@ public sealed partial class MonsterPop
             if(++count==2)break;
         }
     }
-    static string GreenPoints(int value)=>"<color=#087A40>+"+value+" puan</color>";
+    static string GreenPoints(int value)=>"<color=#087A40>+"+value+GameText.Points+"</color>";
 
     IEnumerator FloatPoints(PopBoard.Wave wave)
     {

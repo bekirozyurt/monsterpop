@@ -16,8 +16,8 @@ public static class PopBuild
         PlayerSettings.companyName = "Monster Games";
         PlayerSettings.productName = "Monster Pop";
         PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, "com.monstergames.monsterpop");
-        PlayerSettings.bundleVersion = "0.1.3";
-        PlayerSettings.Android.bundleVersionCode = 4;
+        PlayerSettings.bundleVersion = "0.1.4";
+        PlayerSettings.Android.bundleVersionCode = 5;
         PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel26;
         PlayerSettings.Android.targetSdkVersion = (AndroidSdkVersions)36;
         PlayerSettings.Android.useCustomKeystore = false;

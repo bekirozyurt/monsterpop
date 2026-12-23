@@ -1,15 +1,41 @@
-/Library/
-/Temp/
-/Obj/
-/Logs/
-/UserSettings/
-/Builds/
-/MemoryCaptures/
+# Unity generates these directories locally.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.gradle/
+/ExportedObj/
+*.log
+*.apk
+*.aab
+*.unitypackage
+
+# Unity creates projects at the root. Keep hand-written projects under Tools.
+/*.csproj
+/*.sln
+/*.slnx
+/Tools/**/bin/
+/Tools/**/obj/
 .vs/
 .idea/
+*.suo
+*.user
 .DS_Store
-*.csproj
-*.sln
-*.slnx
+Thumbs.db
+
+# Local credentials and signing material
 *.keystore
 *.jks
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+
+# Website dependencies
+node_modules/
