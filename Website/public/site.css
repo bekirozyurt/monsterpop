@@ -22,7 +22,7 @@ small{display:block;margin-top:28px;font-weight:700}
 .scene img,.scene b{position:absolute;object-fit:contain;filter:drop-shadow(0 20px 14px #10378138)}
 .scene .isle{width:146%;height:152%;object-fit:cover;top:-17%;left:-22%;mask-image:radial-gradient(ellipse,#000 34%,transparent 69%);opacity:.73}
 .frost{width:74%;left:12%;top:7%;transform:rotate(-8deg)}
-.pip{width:33%;left:1%;bottom:2%;transform:rotate(-13deg)}
+.pip{z-index:1;width:31%;left:0;bottom:0;transform:rotate(-13deg)}
 .sprout{width:34%;right:0;bottom:7%;transform:rotate(13deg)}
 .scene b{font-size:54px;left:3%;top:28%;color:#fff598}
 .scene b+b{font-size:35px;left:80%;top:9%}.scene b:last-child{top:76%;left:52%;color:white}
