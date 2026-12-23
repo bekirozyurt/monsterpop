@@ -1,0 +1,7 @@
+# Monster Pop · Frost
+
+Referans olarak oyundaki `Assets/Resources/Portraits/Frost.png` kullanıldı. Yeni karakter görseli yerleşik Imagegen aracıyla üretildi. Kaynak görsel `Assets/Branding/Frost.png`. Unity editöründe **Monster Pop → Refresh Android icons** komutu Android için katmanları ve birleşik simgeyi üretir.
+
+## Üretim istemi
+
+Create one square mobile game launcher icon foreground asset for Monster Pop. Use the supplied in-game portrait as the character reference for Frost. Draw JUST the blue blob mascot, isolated on a fully transparent background. Keep its signature rounded trapezoid body, simple bright ice-blue skin, big widely spaced white eyes with glossy midnight-blue pupils, short squared blue button nose, distinctive chunky little rounded ivory teeth and pink tongue. Give it an adorable joyful open smile, as if laughing in delight, looking straight at the player, a small dynamic tilt. Render as a premium polished, tactile stylized 3D mobile puzzle game mascot with a plump clean silhouette, cyan light on top, saturated sky-blue midtones, deeper blue-violet shaded lower contours, creamy rim highlights, big crisp catchlights. Bold, simple readable shapes even at tiny sizes. Keep the entire creature centered, nearly filling the square, with a small transparent margin on all sides, no clipping. No extra limbs, no horns, no hair, no letters, no text, no frame, no icon tile, no logos, no watermark, no backdrop, no cast shadow.

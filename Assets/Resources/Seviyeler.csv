@@ -1,0 +1,31 @@
+seviye,boyut,kadro,hamle,puan,tur,adet,buz
+1,5,Pip Miso Sprout Frost,6,300,-,0,-
+2,5,Pip Miso Sprout Frost,7,650,-,0,-
+3,5,Pip Miso Sprout Frost,8,850,-,0,-
+4,5,Pip Miso Sprout Frost,9,1000,Pip,3,-
+5,5,Pip Miso Sprout Frost,9,1200,Miso,6,-
+6,6,Pip Miso Sprout Frost,10,1800,Sprout,6,-
+7,6,Pip Miso Sprout Frost Ember,11,1350,Frost,3,-
+8,6,Pip Miso Sprout Frost Ember,11,1550,Pip,4,-
+9,6,Pip Miso Sprout Frost Ember,12,1800,Sprout,6,-
+10,6,Pip Miso Sprout Frost Ember,12,2000,Miso,6,-
+11,6,Pip Miso Sprout Frost Ember,11,1550,-,0,C3 D3
+12,6,Pip Miso Sprout Frost Ember,11,1750,-,0,C3 D3 C4 D4
+13,6,Pip Miso Sprout Frost Ember,12,1900,Frost,3,B3 C3 D3 E3
+14,6,Pip Miso Sprout Frost Ember,12,2100,Pip,6,B3 C3 D3 E3
+15,6,Pip Miso Sprout Frost Ember,13,2350,Miso,7,B3 C3 D3 E3 C4 D4
+16,7,Pip Miso Sprout Frost Ember,13,2600,-,0,C3 E3 C5 E5
+17,7,Pip Miso Sprout Frost Ember,14,2900,Sprout,6,C3 E3 C5 E5
+18,7,Pip Miso Sprout Frost Ember,14,3150,Frost,6,C3 D3 E3 C5 D5 E5
+19,7,Pip Miso Sprout Frost Ember,14,3350,Pip,8,C3 D3 E3 C5 D5 E5
+20,7,Pip Miso Sprout Frost Ember,14,3600,Miso,9,C3 D3 E3 C4 E4 C5 D5 E5
+21,7,Pip Miso Sprout Frost Ember Boo,14,2050,Boo,6,-
+22,7,Pip Miso Sprout Frost Ember Boo,14,2250,Ember,8,D3 D5
+23,7,Pip Miso Sprout Frost Ember Boo,15,2450,Frost,9,C3 E3 C5 E5
+24,7,Pip Miso Sprout Frost Ember Boo,15,2650,Sprout,9,C3 D3 E3 C5 D5 E5
+25,7,Pip Miso Sprout Frost Ember Boo,15,2850,Pip,9,C3 D3 E3 C5 D5 E5
+26,8,Pip Miso Sprout Frost Ember Boo,16,3050,-,0,B3 D3 F3 B5 D5 F5
+27,8,Pip Miso Sprout Frost Ember Boo,16,3250,Ember,6,B3 D3 F3 B5 D5 F5
+28,8,Pip Miso Sprout Frost Ember Boo,16,3400,Miso,8,B3 D3 F3 B5 D5 F5
+29,8,Pip Miso Sprout Frost Ember Boo,16,3750,Frost,8,B3 C3 E3 F3 B5 C5 E5 F5
+30,8,Pip Miso Sprout Frost Ember Boo,16,4100,Ember,9,B3 C3 E3 F3 B5 C5 E5 F5 D4
