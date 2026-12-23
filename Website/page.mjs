@@ -6,7 +6,7 @@ export function page(lang){
  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
  <title>Monster Pop · ${t('Üçlü Eşleştirme','Match Three')}</title><meta name="description" content="${headline} ${t('3 ada, 6 canavar ve 30 bölüm.','3 islands, 6 monsters and 30 puzzles.')}">
  <meta property="og:image" content="https://monsterpop.kirbay.com/cover.webp"><meta name="theme-color" content="#157fd8">
- <link rel="icon" href="/icon.png"><link rel="stylesheet" href="/site.css"><script defer src="/site.js"></script></head>
+ <link rel="icon" href="/icon.png"><link rel="stylesheet" href="/site.css?v=43e06dd"><script defer src="/site.js?v=43e06dd"></script></head>
  <body><div class="sky"><header><a class="brand" href="/${lang}/"><img width="46" height="46" alt="" src="/icon.png"> Monster Pop</a>
  <nav><a href="#play">${t('Nasıl oynanır?','How to play')}</a><a href="${support}">${t('Destek','Support')}</a><a class="lang" href="/${tr?'en':'tr'}/">${tr?'EN':'TR'}</a></nav></header>
  <main><section class="hero"><div class="intro"><h1><img src="/logo.webp" alt="Monster Pop" width="920" height="475"></h1>
