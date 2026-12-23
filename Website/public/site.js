@@ -3,9 +3,9 @@ const tr=document.documentElement.lang==='tr'
 const guide=document.querySelector('.guide'),heading=guide.querySelector('h2'),copy=guide.querySelector('p')
 const hints=[
  [heading.textContent,copy.textContent],
- tr?['Buzları kır','Çiçek Vadisi’nde ortadaki dört buzu kır. 11 hamlede 1.750 puana ulaş.']:['Break the ice','Clear the four frozen tiles at the center of Flower Valley. Reach 1,750 points in 11 moves.'],
- tr?['Sprout’u bul','Yıldız Zirvesi’nde dokuz Sprout topla ve altı buzlu kutuyu temizle. Hedefe ulaşmak için 15 hamlen var.']:['Find Sprout','Collect nine Sprouts and clear six frozen tiles at Star Peak. You have 15 moves to reach the target.'],
- tr?['Son adım','Son bölümde dokuz Ember topla. 16 hamlede buzları kır ve 4.100 puana ulaş.']:['One last puzzle','Match nine Embers, clear the ice and reach 4,100 points in 16 moves.']
+ tr?['Çiçekleri topla','Çiçekli kutuda eşleştir. Üzerinde 2 yazan buzları kırmak için iki kez yanlarında patlama yap.']:['Pick the flowers','Match on a flower tile to pick it. Break thick ice marked with a 2 by making two matches next to it.'],
+ tr?['Yıldızları indir','Yıldızların altında eşleşmeler yaparak onları en alta indir. Sekiz Rex topla.']:['Bring down the stars','Match below the stars to bring them to the bottom row. Collect eight Rex monsters.'],
+ tr?['Zirvede son sınav','İki hamle boyunca sarmaşıkları temizlemezsen yayılırlar. Fitil yanınca bombayla 3×3 alanı temizle.']:['The final climb','Vines spread after two moves without cutting any. Use a fully charged blast to clear a 3×3 area.']
 ]
 buttons.forEach((button,i)=>button.addEventListener('click',()=>{
  for(const other of buttons)other.setAttribute('aria-pressed',String(other===button))

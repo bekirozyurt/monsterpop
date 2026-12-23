@@ -36,7 +36,7 @@ button span{border-radius:50%;background:#fff;color:#1955ad;padding:7px;min-widt
 button[aria-pressed=true]{background:#275cce;color:white;box-shadow:0 4px #163c95}
 button:hover,.cta:hover{transform:translateY(-2px)}nav a:hover,footer a:hover{text-decoration:underline}
 .cast,footer{color:white}.cast{background:#203a87;text-align:center;padding:55px 0}
-figure{margin:12px;width:16%}figure img{width:92%;height:126px;object-fit:contain}figcaption{font-size:23px}
+figure{margin:12px 0;width:16%}figure img{width:92%;height:126px;object-fit:contain}figcaption{font-size:23px}
 footer{background:#122963;width:100%;padding:28px 6%;gap:20px;font-size:14px;flex-wrap:wrap}footer span{margin-right:auto}
 @media(max-width:760px){nav{gap:16px;font-size:14px}nav a:first-child{display:none}.brand{font-size:21px}.brand img{width:36px;height:36px}header{padding:16px 0}.hero,#play{flex-direction:column;padding:22px 0 40px}.intro,.guide{width:100%}.intro img{width:min(355px,90%)}.scene{width:min(400px,90%);margin-top:15px}.scene .isle{height:130%}.intro h2{margin:8px 0 12px}.intro p{margin-bottom:18px}.cta{font-size:22px}small{font-size:12px}.guide{order:-1}#play{padding:42px 0 64px;gap:35px}.phone{width:min(73%,280px)}.cast div{flex-wrap:wrap}figure{width:31%;margin:12px 0}figure img{height:85px}button{font-size:16px;padding:8px;gap:6px}footer span{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
